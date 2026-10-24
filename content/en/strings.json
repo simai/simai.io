@@ -18,6 +18,7 @@
   "product.unavailable": "Not available yet",
   "product.in_language": "In Russian",
   "family.empty": "Products of this family appear here when their first public versions are out.",
+  "footer.author": "Author — Rim Zabarov",
   "footer.source": "Portal source code",
   "footer.build": "Build",
   "footer.framework": "SIMAI Framework",

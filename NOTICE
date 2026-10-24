@@ -1,7 +1,14 @@
 simai.io portal (simai/simai.io)
-Copyright 2026 Rim Zabarov and contributors
+Author: Rim Zabarov (Рим Забаров)
+Copyright 2026 Rim Zabarov
 
 This product is licensed under the Apache License, Version 2.0 (LICENSE).
-It contains no third-party code. The pages load Simai Framework from jsDelivr
-at the commit of framework.lock.json. The build uses Ajv (MIT) to validate
-the registry.
+It contains no third-party code. The pages load SIMAI Framework (simai/ui,
+Apache License 2.0) from jsDelivr at the commit of framework.lock.json. The
+build uses Ajv (MIT) to validate the registry.
+
+"SIMAI" and "SIMAI Framework" are names of the SIMAI project and trademarks
+of their owner. The licence above grants no right to use them, except as
+needed to describe the origin of the work.
+
+Distributed and supported under licence by ООО «Симай».

@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you refer to the simai.io portal, please cite it as below."
+title: "simai.io portal"
+abstract: "The hub of the SIMAI product sites."
+type: software
+authors:
+  - family-names: "Zabarov"
+    given-names: "Rim"
+    email: "rim@zabarov.com"
+license: Apache-2.0
+repository-code: "https://github.com/simai/simai.io"
+url: "https://simai.io/"

@@ -18,6 +18,7 @@
   "product.unavailable": "Пока недоступно",
   "product.in_language": "На русском",
   "family.empty": "Продукты этого семейства появятся здесь, когда выйдут их первые публичные версии.",
+  "footer.author": "Автор — Рим Забаров",
   "footer.source": "Исходный код портала",
   "footer.build": "Сборка",
   "footer.framework": "SIMAI Framework",
