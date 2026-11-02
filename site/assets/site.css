@@ -160,7 +160,9 @@ h3 { font-size: 1.0625rem; line-height: 1.4; font-weight: 700; }
   padding: var(--space-4);
   border: 1px solid var(--sf-outline-variant);
   border-radius: var(--radius-l);
-  background: var(--sf-surface-container);
+  /* surface-container is translucent and the background effect would show
+     through the text; lay it over the solid surface so the card is opaque. */
+  background: linear-gradient(var(--sf-surface-container), var(--sf-surface-container)), var(--sf-surface-0);
 }
 .card:has(a.card__link):hover { border-color: var(--sf-primary); }
 .card__meta { display: flex; flex-wrap: wrap; gap: var(--space-2); font-size: 0.8125rem; color: var(--ink-muted); }
@@ -171,7 +173,7 @@ h3 { font-size: 1.0625rem; line-height: 1.4; font-weight: 700; }
 .card:has(.card__link:focus-visible) { outline: 2px solid var(--sf-primary); outline-offset: 2px; }
 .card__summary { color: var(--ink-muted); font-size: 0.9375rem; line-height: 1.5; }
 .card__host { font-size: 0.8125rem; color: var(--ink-muted); overflow-wrap: anywhere; }
-.card--soon { background: transparent; border-style: dashed; }
+.card--soon { background: var(--sf-surface-0); border-style: dashed; }
 
 .badge {
   display: inline-flex;
