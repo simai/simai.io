@@ -154,8 +154,8 @@ h3 { font-size: 1.0625rem; line-height: 1.4; font-weight: 700; }
 }
 .card {
   position: relative;
-  display: grid;
-  align-content: start;
+  display: flex;
+  flex-direction: column;
   gap: var(--space-2);
   padding: var(--space-4);
   border: 1px solid var(--sf-outline-variant);
@@ -170,7 +170,8 @@ h3 { font-size: 1.0625rem; line-height: 1.4; font-weight: 700; }
 .card__link:focus-visible { outline: none; }
 .card:has(.card__link:focus-visible) { outline: 2px solid var(--sf-primary); outline-offset: 2px; }
 .card__summary { color: var(--ink-muted); font-size: 0.9375rem; line-height: 1.5; }
-.card__host { font-size: 0.8125rem; color: var(--ink-muted); overflow-wrap: anywhere; }
+/* The address sits on the card's bottom edge, level across a row. */
+.card__host { margin-block-start: auto; font-size: 0.8125rem; color: var(--ink-muted); overflow-wrap: anywhere; }
 .card--soon { background: var(--sf-surface-0); border-style: dashed; }
 
 .badge {
