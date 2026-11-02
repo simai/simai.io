@@ -160,9 +160,7 @@ h3 { font-size: 1.0625rem; line-height: 1.4; font-weight: 700; }
   padding: var(--space-4);
   border: 1px solid var(--sf-outline-variant);
   border-radius: var(--radius-l);
-  /* surface-container is translucent and the background effect would show
-     through the text; lay it over the solid surface so the card is opaque. */
-  background: linear-gradient(var(--sf-surface-container), var(--sf-surface-container)), var(--sf-surface-0);
+  background: var(--sf-surface-1);
 }
 .card:has(a.card__link):hover { border-color: var(--sf-primary); }
 .card__meta { display: flex; flex-wrap: wrap; gap: var(--space-2); font-size: 0.8125rem; color: var(--ink-muted); }
