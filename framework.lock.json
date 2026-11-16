@@ -2,12 +2,12 @@
   "schema": "simai.io.framework-lock",
   "version": 1,
   "note": "The Framework release the portal shell is served against, and the effects catalogue its pages place backgrounds from. Pages load the Framework from jsDelivr's npm form at ui.version (the /gh/ form is retired); ui.commit is the release's core runtime commit, and the npm files must equal its distr/ byte for byte. Take the pair from contracts/releases/<pair>.lock.json in simai/ui, never from a branch head. effects.commit is a catalogue commit its Pages deployed; SF.Effects checks every effect file against the catalogue's SHA-256.",
-  "pair": "ui-32c7a64e4575",
+  "pair": "ui-22690ab1c1dd",
   "ui": {
     "repository": "simai/ui",
-    "commit": "32c7a64e457583eaf5a1860590001217a86b5af9",
+    "commit": "22690ab1c1dd9d1ecf1192d13f6f44c1036244e3",
     "npm": "@simai-studio/ui",
-    "version": "5.20261019.2041"
+    "version": "5.20261115.1622"
   },
   "cdn": "https://cdn.jsdelivr.net/npm/@simai-studio/ui@{version}/distr/",
   "effects": {

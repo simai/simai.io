@@ -23,7 +23,7 @@ product site replace their own header and footer with it.
   Docara's; the current one has a check. Switching keeps the section
   (`#hash`).
 - **Theme switch:** the Framework's
-  `<sf-button-group appearance="segmented" theme-switch>`, which offers
+  `<sf-segmented theme-switch>`, which offers
   system, light and dark. It shows `SF.Loader.themePreference`, calls
   `SF.Loader.setTheme` on a choice and labels itself in the page
   language.
