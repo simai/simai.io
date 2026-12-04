@@ -110,6 +110,8 @@ h3 { font-size: 1.0625rem; line-height: 1.4; font-weight: 700; }
   border-radius: var(--radius-s);
   color: var(--sf-on-surface);
   text-decoration: none;
+  /* A language name stays on one line (Português (Brasil)). */
+  white-space: nowrap;
 }
 .lang__option:hover { background: var(--sf-surface-container-hover); }
 
