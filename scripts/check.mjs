@@ -56,7 +56,7 @@ try {
     const name = relative(out, file);
     const html = readFileSync(file, 'utf8');
     if (/\{\{[^}]+\}\}/u.test(html)) problems.push(`${name}: a placeholder is left`);
-    if (!/<html lang="[a-z]{2}"/u.test(html)) problems.push(`${name}: no lang`);
+    if (!/<html lang="[a-z]{2}(?:-(?:[A-Z][a-z]{3}|[A-Z]{2}))?" dir="(?:ltr|rtl)"/u.test(html)) problems.push(`${name}: no lang or dir`);
     if (!/<title>[^<]+<\/title>/u.test(html)) problems.push(`${name}: no title`);
     if (!/<link rel="canonical" href="https:\/\/[^"]+">/u.test(html)) problems.push(`${name}: no canonical link`);
     const redirect = /http-equiv="refresh"/u.test(html);
