@@ -22,11 +22,29 @@
       "status": "stable",
       "title": {
         "ru": "SIMAI Framework",
-        "en": "SIMAI Framework"
+        "en": "SIMAI Framework",
+        "zh-Hans": "SIMAI Framework",
+        "es": "SIMAI Framework",
+        "pt-BR": "SIMAI Framework",
+        "de": "SIMAI Framework",
+        "fr": "SIMAI Framework",
+        "it": "SIMAI Framework",
+        "ja": "SIMAI Framework",
+        "ko": "SIMAI Framework",
+        "ar": "SIMAI Framework"
       },
       "summary": {
         "ru": "Фронтенд-фреймворк SIMAI: ядро, утилиты, компоненты и смарт-компоненты для сайтов и интерфейсов.",
-        "en": "The SIMAI front-end framework: core, utilities, components and smart components for sites and interfaces."
+        "en": "The SIMAI front-end framework provides the core, utilities, components and smart components for websites and user interfaces.",
+        "zh-Hans": "SIMAI 的前端框架，提供用于构建网站和界面的核心模块、实用工具、组件和智能组件。",
+        "es": "El framework de frontend de SIMAI reúne un núcleo, utilidades, componentes y componentes inteligentes para crear sitios web e interfaces.",
+        "pt-BR": "O framework de front-end da SIMAI reúne núcleo, utilitários, componentes e componentes inteligentes para criar sites e interfaces.",
+        "de": "Das Frontend-Framework von SIMAI bündelt Kern, Hilfsklassen, Komponenten und Smart-Komponenten für Websites und Benutzeroberflächen.",
+        "fr": "Le framework front-end de SIMAI pour créer des sites et des interfaces : noyau, utilitaires, composants et composants intelligents.",
+        "it": "Il framework front-end di SIMAI per siti e interfacce: nucleo, utilità, componenti e componenti smart.",
+        "ja": "サイトや UI の開発に使える SIMAI のフロントエンドフレームワーク。コア、ユーティリティ、コンポーネント、スマートコンポーネントを提供します。",
+        "ko": "웹사이트와 인터페이스 개발을 위한 SIMAI 프런트엔드 프레임워크입니다. 코어, 유틸리티, 컴포넌트, 스마트 컴포넌트를 제공합니다.",
+        "ar": "إطار عمل SIMAI لتطوير الواجهات الأمامية. يضم النواة والفئات المساعدة والمكوّنات والمكوّنات الذكية لبناء المواقع والواجهات."
       }
     },
     {
@@ -35,11 +53,29 @@
       "status": "stable",
       "title": {
         "ru": "Docara",
-        "en": "Docara"
+        "en": "Docara",
+        "zh-Hans": "Docara",
+        "es": "Docara",
+        "pt-BR": "Docara",
+        "de": "Docara",
+        "fr": "Docara",
+        "it": "Docara",
+        "ja": "Docara",
+        "ko": "Docara",
+        "ar": "Docara"
       },
       "summary": {
         "ru": "Генератор сайтов документации из Markdown на компонентах SIMAI Framework.",
-        "en": "Documentation sites from Markdown, built with SIMAI Framework components."
+        "en": "Generate documentation sites from Markdown using SIMAI Framework components.",
+        "zh-Hans": "使用 SIMAI Framework 组件将 Markdown 文档生成为文档网站。",
+        "es": "Generador de sitios de documentación a partir de Markdown con componentes de SIMAI Framework.",
+        "pt-BR": "Gerador de sites de documentação a partir de Markdown com componentes do SIMAI Framework.",
+        "de": "Erstellt aus Markdown Dokumentationswebsites mit Komponenten von SIMAI Framework.",
+        "fr": "Un générateur de sites de documentation à partir de Markdown, fondé sur les composants de SIMAI Framework.",
+        "it": "Un generatore di siti di documentazione che parte da Markdown e usa i componenti di SIMAI Framework.",
+        "ja": "SIMAI Framework のコンポーネントを使って、Markdown からドキュメントサイトを生成します。",
+        "ko": "SIMAI Framework 컴포넌트를 사용해 Markdown으로 작성한 문서를 문서 사이트로 만들어 줍니다.",
+        "ar": "يولّد مواقع توثيق من ملفات Markdown باستخدام مكوّنات SIMAI Framework."
       }
     },
     {
@@ -48,11 +84,29 @@
       "status": "stable",
       "title": {
         "ru": "Стандарты",
-        "en": "Standards"
+        "en": "Standards",
+        "zh-Hans": "标准",
+        "es": "Estándares",
+        "pt-BR": "Padrões",
+        "de": "Standards",
+        "fr": "Standards",
+        "it": "Standard",
+        "ja": "標準",
+        "ko": "표준",
+        "ar": "المعايير"
       },
       "summary": {
         "ru": "Открытые стандарты и форматы SIMAI: как проекты описывают знания для ИИ, как объекты следуют правилам, как переносятся данные и как устроены компоненты фреймворка.",
-        "en": "Open SIMAI standards and formats: how projects describe their knowledge for AI, how objects follow rules, how data moves between systems and how framework components are built."
+        "en": "Open SIMAI standards and formats for describing project knowledge for AI, applying rules to objects, moving data between systems and designing framework components.",
+        "zh-Hans": "SIMAI 的开放标准和格式涵盖项目如何为 AI 描述知识、对象如何遵循规则、数据如何迁移，以及框架组件如何构建。",
+        "es": "Estándares y formatos abiertos de SIMAI que definen cómo los proyectos describen sus conocimientos para la IA, cómo los objetos aplican reglas, cómo se transfieren los datos y cómo se estructuran los componentes del framework.",
+        "pt-BR": "Padrões e formatos abertos da SIMAI que definem como os projetos descrevem seu conhecimento para a IA, como os objetos seguem regras, como os dados são transferidos e como os componentes do framework são estruturados.",
+        "de": "Die offenen Standards und Formate von SIMAI zeigen, wie Projekte Wissen für KI beschreiben, wie Objekte Regeln anwenden, wie Systeme Daten austauschen und wie Framework-Komponenten aufgebaut sind.",
+        "fr": "Les standards et formats ouverts de SIMAI décrivent comment présenter les connaissances d’un projet à l’IA, appliquer des règles aux objets, transférer des données et structurer les composants du framework.",
+        "it": "Gli standard e i formati aperti di SIMAI descrivono come presentare le conoscenze di un progetto all’IA, applicare regole agli oggetti, trasferire dati e strutturare i componenti del framework.",
+        "ja": "SIMAI のオープンな標準とフォーマット。AI に向けたプロジェクト知識の記述、オブジェクトへのルール適用、データの移行、フレームワークのコンポーネント構成を扱います。",
+        "ko": "SIMAI의 개방형 표준과 형식입니다. 프로젝트 지식을 AI가 읽을 수 있게 기술하는 방법, 객체의 규칙 적용, 데이터 이전, 프레임워크 컴포넌트의 구조를 다룹니다.",
+        "ar": "تبيّن معايير SIMAI وتنسيقاتها المفتوحة كيف تصف المشاريع معارفها للذكاء الاصطناعي، وكيف تطبّق الكائنات القواعد، وكيف تنتقل البيانات بين الأنظمة، وكيف تُبنى مكوّنات إطار العمل."
       }
     },
     {
@@ -61,11 +115,29 @@
       "status": "stable",
       "title": {
         "ru": "Инструменты",
-        "en": "Tools"
+        "en": "Tools",
+        "zh-Hans": "工具",
+        "es": "Herramientas",
+        "pt-BR": "Ferramentas",
+        "de": "Werkzeuge",
+        "fr": "Outils",
+        "it": "Strumenti",
+        "ja": "ツール",
+        "ko": "도구",
+        "ar": "الأدوات"
       },
       "summary": {
         "ru": "Инструменты для серверов и проектов SIMAI: подготовка окружения, сайты, обслуживание.",
-        "en": "Tools for SIMAI servers and projects: environment setup, sites and operations."
+        "en": "Tools for setting up environments, managing sites and maintaining SIMAI servers and projects.",
+        "zh-Hans": "面向 SIMAI 服务器和项目的工具，用于配置环境、搭建网站和日常维护。",
+        "es": "Herramientas para preparar entornos, gestionar sitios web y mantener servidores y proyectos de SIMAI.",
+        "pt-BR": "Ferramentas para preparar ambientes, gerenciar sites e manter servidores e projetos da SIMAI.",
+        "de": "Werkzeuge zum Einrichten von Umgebungen und zum Verwalten und Warten von Websites für Server und Projekte von SIMAI.",
+        "fr": "Des outils pour préparer l’environnement, gérer les sites et assurer la maintenance des serveurs et des projets SIMAI.",
+        "it": "Strumenti per configurare l’ambiente, gestire i siti e curare la manutenzione di server e progetti SIMAI.",
+        "ja": "SIMAI のサーバーやプロジェクトで、環境構築、サイトの管理、保守に使うツールです。",
+        "ko": "SIMAI 서버와 프로젝트의 환경 구성, 사이트 관리, 유지보수에 쓰는 도구입니다.",
+        "ar": "أدوات لخوادم SIMAI ومشاريعها لإعداد بيئات العمل وإدارة المواقع وصيانتها."
       }
     }
   ],
@@ -77,11 +149,29 @@
       "status": "stable",
       "title": {
         "ru": "Документация",
-        "en": "Documentation"
+        "en": "Documentation",
+        "zh-Hans": "文档",
+        "es": "Documentación",
+        "pt-BR": "Documentação",
+        "de": "Dokumentation",
+        "fr": "Documentation",
+        "it": "Documentazione",
+        "ja": "ドキュメント",
+        "ko": "문서",
+        "ar": "الوثائق"
       },
       "summary": {
         "ru": "Руководство и справочник: утилиты, компоненты, раскладки, темы.",
-        "en": "Guide and reference: utilities, components, layouts, themes."
+        "en": "Guides and reference material for utilities, components, layouts and themes.",
+        "zh-Hans": "涵盖实用工具、组件、布局和主题的指南与参考手册。",
+        "es": "Guía y referencia de utilidades, componentes, diseños y temas.",
+        "pt-BR": "Guia e referência de utilitários, componentes, layouts e temas.",
+        "de": "Leitfaden und Referenz zu Hilfsklassen, Komponenten, Layouts und Themes.",
+        "fr": "Guide et référence des utilitaires, des composants, des mises en page et des thèmes.",
+        "it": "Guida e riferimento per utilità, componenti, layout e temi.",
+        "ja": "ユーティリティ、コンポーネント、レイアウト、テーマのガイドとリファレンスです。",
+        "ko": "유틸리티, 컴포넌트, 레이아웃, 테마에 관한 가이드와 레퍼런스입니다.",
+        "ar": "دليل ومرجع للفئات المساعدة والمكوّنات والتخطيطات والسمات."
       },
       "repository": "simai/ui-doc",
       "placement": {
@@ -96,11 +186,29 @@
       "status": "beta",
       "title": {
         "ru": "Фоновые эффекты",
-        "en": "Background effects"
+        "en": "Background effects",
+        "zh-Hans": "背景效果",
+        "es": "Efectos de fondo",
+        "pt-BR": "Efeitos de fundo",
+        "de": "Hintergrundeffekte",
+        "fr": "Effets d’arrière-plan",
+        "it": "Effetti di sfondo",
+        "ja": "背景エフェクト",
+        "ko": "배경 효과",
+        "ar": "تأثيرات الخلفية"
       },
       "summary": {
         "ru": "Каталог анимированных фонов с живым примером, настройками и кодом подключения.",
-        "en": "A catalogue of animated backgrounds with a live preview, settings and embed code."
+        "en": "Explore animated backgrounds with live previews, settings and embed code.",
+        "zh-Hans": "浏览动态背景，实时预览效果、调整设置并获取嵌入代码。",
+        "es": "Catálogo de fondos animados con vista previa interactiva, opciones de configuración y código para integrarlos.",
+        "pt-BR": "Catálogo de fundos animados com prévia interativa, opções de configuração e código para incorporá-los ao site.",
+        "de": "Animierte Hintergründe mit Live-Vorschau, Einstellungen und Code zum Einbinden.",
+        "fr": "Un catalogue d’arrière-plans animés avec aperçu interactif, réglages et code d’intégration.",
+        "it": "Un catalogo di sfondi animati con anteprime interattive, impostazioni e codice da incorporare.",
+        "ja": "動く背景のカタログ。プレビューで効果を確かめ、設定を調整して埋め込みコードを取得できます。",
+        "ko": "움직이는 배경을 미리 보고 설정을 조정한 뒤 삽입 코드를 가져올 수 있는 카탈로그입니다.",
+        "ar": "مجموعة من الخلفيات المتحركة، مع معاينة مباشرة وإعدادات وشفرة تضمين لكل خلفية."
       },
       "repository": "simai/ui-effects",
       "placement": {
@@ -115,11 +223,29 @@
       "status": "stable",
       "title": {
         "ru": "Иконки",
-        "en": "Icons"
+        "en": "Icons",
+        "zh-Hans": "图标",
+        "es": "Iconos",
+        "pt-BR": "Ícones",
+        "de": "Icons",
+        "fr": "Icônes",
+        "it": "Icone",
+        "ja": "アイコン",
+        "ko": "아이콘",
+        "ar": "الأيقونات"
       },
       "summary": {
         "ru": "Шрифты Material Symbols, нарезанные ровно под иконки страницы: килобайты вместо мегабайт.",
-        "en": "Material Symbols fonts cut down to the icons a page uses: kilobytes instead of megabytes."
+        "en": "Material Symbols fonts include only the icons your page uses, cutting megabytes down to kilobytes.",
+        "zh-Hans": "Material Symbols 字体仅包含当前页面用到的图标，文件大小从兆字节降至千字节。",
+        "es": "Fuentes de Material Symbols que solo incluyen los iconos de cada página y ocupan kilobytes en lugar de megabytes.",
+        "pt-BR": "Fontes do Material Symbols que incluem apenas os ícones usados na página e ocupam quilobytes em vez de megabytes.",
+        "de": "Die Schriften von Material Symbols enthalten nur die Icons, die eine Seite verwendet. So genügen Kilobyte statt Megabyte.",
+        "fr": "Des polices Material Symbols limitées aux icônes utilisées sur la page : quelques kilo-octets au lieu de mégaoctets.",
+        "it": "Font Material Symbols ridotti alle sole icone usate nella pagina: kilobyte anziché megabyte.",
+        "ja": "ページで使うアイコンだけを Material Symbols から抽出し、フォントをメガバイト単位からキロバイト単位に抑えます。",
+        "ko": "페이지에서 쓰는 아이콘만 Material Symbols에서 추출해 폰트 크기를 메가바이트에서 킬로바이트 단위로 줄입니다.",
+        "ar": "خطوط Material Symbols بحجم صغير. تتضمن فقط الأيقونات المستخدمة في الصفحة، فيُقاس حجمها بالكيلوبايت بدلًا من الميغابايت."
       },
       "repository": "simai/ui-icons",
       "placement": {
@@ -134,11 +260,29 @@
       "status": "beta",
       "title": {
         "ru": "Плейграунд",
-        "en": "Playground"
+        "en": "Playground",
+        "zh-Hans": "交互式沙盒",
+        "es": "Playground",
+        "pt-BR": "Playground",
+        "de": "Playground",
+        "fr": "Bac à sable",
+        "it": "Area di prova",
+        "ja": "プレイグラウンド",
+        "ko": "플레이그라운드",
+        "ar": "بيئة التجربة"
       },
       "summary": {
         "ru": "Интерактивная песочница: компоненты, состояния и темы в браузере.",
-        "en": "An interactive sandbox: components, states and themes in the browser."
+        "en": "Try components, states and themes in an interactive browser sandbox.",
+        "zh-Hans": "在浏览器中试用组件，切换状态和主题。",
+        "es": "Un entorno interactivo para probar componentes, estados y temas en el navegador.",
+        "pt-BR": "Ambiente interativo para testar componentes, estados e temas no navegador.",
+        "de": "Komponenten, Zustände und Themes direkt im Browser ausprobieren.",
+        "fr": "Testez les composants, leurs états et les thèmes dans votre navigateur.",
+        "it": "Prova i componenti, i loro stati e i temi direttamente nel browser.",
+        "ja": "ブラウザーでコンポーネントやその状態、テーマを試せるサンドボックスです。",
+        "ko": "브라우저에서 컴포넌트와 각 상태, 테마를 직접 시험해 보는 공간입니다.",
+        "ar": "جرّب المكوّنات وحالاتها والسمات مباشرة في المتصفح."
       },
       "repository": null,
       "placement": {
@@ -153,11 +297,29 @@
       "status": "beta",
       "title": {
         "ru": "Студия смарт-процессов",
-        "en": "Smart process studio"
+        "en": "Smart process studio",
+        "zh-Hans": "智能流程工作室",
+        "es": "Estudio de procesos inteligentes",
+        "pt-BR": "Estúdio de processos inteligentes",
+        "de": "Studio für Smart-Prozesse",
+        "fr": "Studio de processus intelligents",
+        "it": "Studio dei processi smart",
+        "ja": "スマートプロセススタジオ",
+        "ko": "스마트 프로세스 스튜디오",
+        "ar": "استوديو العمليات الذكية"
       },
       "summary": {
         "ru": "Сборка и проверка смарт-компонентов и процессов без кода.",
-        "en": "Build and check smart components and processes without code."
+        "en": "Build and test smart components and processes without writing code.",
+        "zh-Hans": "无需编写代码即可搭建和验证智能组件与流程。",
+        "es": "Crea y prueba componentes y procesos inteligentes sin escribir código.",
+        "pt-BR": "Crie e teste componentes e processos inteligentes sem escrever código.",
+        "de": "Smart-Komponenten und Prozesse ohne Programmierung zusammenstellen und prüfen.",
+        "fr": "Créez et testez des composants et des processus intelligents sans écrire de code.",
+        "it": "Crea e verifica componenti e processi smart senza scrivere codice.",
+        "ja": "コードを書かずにスマートコンポーネントやプロセスを組み立て、動作を確認できます。",
+        "ko": "코드를 작성하지 않고 스마트 컴포넌트와 프로세스를 구성하고 검증할 수 있습니다.",
+        "ar": "أنشئ المكوّنات الذكية والعمليات واختبرها من دون كتابة شفرة."
       },
       "repository": null,
       "placement": {
@@ -172,11 +334,29 @@
       "status": "beta",
       "title": {
         "ru": "Настройка тем",
-        "en": "Theme editor"
+        "en": "Theme editor",
+        "zh-Hans": "主题编辑器",
+        "es": "Editor de temas",
+        "pt-BR": "Editor de temas",
+        "de": "Theme-Editor",
+        "fr": "Éditeur de thèmes",
+        "it": "Editor dei temi",
+        "ja": "テーマエディター",
+        "ko": "테마 편집기",
+        "ar": "محرّر السمات"
       },
       "summary": {
         "ru": "Редактор цветовых схем, шрифтов и размеров с экспортом темы.",
-        "en": "Edit colour schemes, fonts and sizes, and export the theme."
+        "en": "Edit colour schemes, fonts and sizes, then export your theme.",
+        "zh-Hans": "调整配色、字体和尺寸，并导出主题。",
+        "es": "Edita esquemas de color, fuentes y tamaños y exporta el tema.",
+        "pt-BR": "Edite esquemas de cores, fontes e tamanhos e exporte o tema.",
+        "de": "Farbschemata, Schriftarten und Größen bearbeiten und das fertige Theme exportieren.",
+        "fr": "Modifiez les palettes de couleurs, les polices et les tailles, puis exportez votre thème.",
+        "it": "Modifica schemi di colori, caratteri e dimensioni, poi esporta il tema.",
+        "ja": "配色、フォント、サイズを編集し、テーマを書き出せます。",
+        "ko": "색 구성표, 글꼴, 크기를 편집하고 테마를 내보낼 수 있습니다.",
+        "ar": "عدّل أنظمة الألوان والخطوط والأحجام ثم صدّر السمة."
       },
       "repository": null,
       "placement": {
@@ -191,11 +371,29 @@
       "status": "beta",
       "title": {
         "ru": "Админка",
-        "en": "Admin"
+        "en": "Admin",
+        "zh-Hans": "管理后台",
+        "es": "Administración",
+        "pt-BR": "Administração",
+        "de": "Administration",
+        "fr": "Administration",
+        "it": "Amministrazione",
+        "ja": "管理画面",
+        "ko": "관리 화면",
+        "ar": "لوحة الإدارة"
       },
       "summary": {
         "ru": "Эталонный интерфейс администрирования на SIMAI Framework.",
-        "en": "The reference administration interface built with SIMAI Framework."
+        "en": "A reference admin interface built with SIMAI Framework.",
+        "zh-Hans": "基于 SIMAI Framework 构建的管理界面参考实现。",
+        "es": "Interfaz de administración de referencia creada con SIMAI Framework.",
+        "pt-BR": "Interface de administração de referência criada com o SIMAI Framework.",
+        "de": "Die Referenzoberfläche für die Administration mit SIMAI Framework.",
+        "fr": "L’interface d’administration de référence créée avec SIMAI Framework.",
+        "it": "L’interfaccia di amministrazione di riferimento realizzata con SIMAI Framework.",
+        "ja": "SIMAI Framework で構築した管理画面のリファレンス実装です。",
+        "ko": "SIMAI Framework로 구현한 관리 인터페이스의 참조 예제입니다.",
+        "ar": "واجهة إدارة مرجعية مبنية باستخدام SIMAI Framework."
       },
       "repository": null,
       "placement": {
@@ -210,11 +408,29 @@
       "status": "stable",
       "title": {
         "ru": "Исходный код",
-        "en": "Source code"
+        "en": "Source code",
+        "zh-Hans": "源代码",
+        "es": "Código fuente",
+        "pt-BR": "Código-fonte",
+        "de": "Quellcode",
+        "fr": "Code source",
+        "it": "Codice sorgente",
+        "ja": "ソースコード",
+        "ko": "소스 코드",
+        "ar": "الشفرة المصدرية"
       },
       "summary": {
         "ru": "Открытый исходный код фреймворка на GitHub.",
-        "en": "The framework's open source code on GitHub."
+        "en": "The framework’s open-source code on GitHub.",
+        "zh-Hans": "在 GitHub 上查看框架的开放源代码。",
+        "es": "Código abierto del framework en GitHub.",
+        "pt-BR": "Código aberto do framework no GitHub.",
+        "de": "Der offene Quellcode des Frameworks auf GitHub.",
+        "fr": "Le code source ouvert du framework sur GitHub.",
+        "it": "Il codice sorgente aperto del framework su GitHub.",
+        "ja": "フレームワークのソースコードを GitHub で公開しています。",
+        "ko": "프레임워크의 오픈 소스 코드를 GitHub에서 확인할 수 있습니다.",
+        "ar": "الشفرة المفتوحة المصدر لإطار العمل على GitHub."
       },
       "repository": "simai/ui-source",
       "placement": {
@@ -229,11 +445,29 @@
       "status": "stable",
       "title": {
         "ru": "Сборщик",
-        "en": "Builder"
+        "en": "Builder",
+        "zh-Hans": "构建工具",
+        "es": "Herramienta de compilación",
+        "pt-BR": "Ferramenta de compilação",
+        "de": "Build-Werkzeug",
+        "fr": "Outil de compilation",
+        "it": "Strumento di compilazione",
+        "ja": "ビルダー",
+        "ko": "빌더",
+        "ar": "أداة البناء"
       },
       "summary": {
         "ru": "Воспроизводимая сборка ядра, утилит, компонентов и смарт-компонентов из исходного кода.",
-        "en": "The reproducible build of the core, utilities, components and smart components from source."
+        "en": "Build the core, utilities, components and smart components from source with reproducible results.",
+        "zh-Hans": "从源代码以可复现的方式构建核心模块、实用工具、组件和智能组件。",
+        "es": "Compilación reproducible del núcleo, las utilidades, los componentes y los componentes inteligentes a partir del código fuente.",
+        "pt-BR": "Compilação reproduzível do núcleo, dos utilitários, dos componentes e dos componentes inteligentes a partir do código-fonte.",
+        "de": "Erzeugt reproduzierbare Builds von Kern, Hilfsklassen, Komponenten und Smart-Komponenten aus dem Quellcode.",
+        "fr": "Compilez le noyau, les utilitaires, les composants et les composants intelligents de manière reproductible à partir du code source.",
+        "it": "Compilazione riproducibile del nucleo, delle utilità, dei componenti e dei componenti smart a partire dal codice sorgente.",
+        "ja": "コア、ユーティリティ、コンポーネント、スマートコンポーネントをソースコードから再現可能な手順でビルドします。",
+        "ko": "코어, 유틸리티, 컴포넌트, 스마트 컴포넌트를 소스 코드에서 재현 가능한 방식으로 빌드합니다.",
+        "ar": "بناء النواة والفئات المساعدة والمكوّنات والمكوّنات الذكية من الشفرة المصدرية، مع إمكان إعادة إنتاج البناء نفسه."
       },
       "repository": "simai/ui-builder",
       "placement": {
@@ -248,11 +482,29 @@
       "status": "beta",
       "title": {
         "ru": "Расширение VS Code",
-        "en": "VS Code extension"
+        "en": "VS Code extension",
+        "zh-Hans": "VS Code 扩展",
+        "es": "Extensión para VS Code",
+        "pt-BR": "Extensão para VS Code",
+        "de": "Erweiterung für VS Code",
+        "fr": "Extension VS Code",
+        "it": "Estensione per VS Code",
+        "ja": "VS Code 拡張機能",
+        "ko": "VS Code 확장",
+        "ar": "إضافة VS Code"
       },
       "summary": {
         "ru": "Подсказки и автодополнение классов, компонентов и смарт-компонентов SIMAI Framework в редакторе.",
-        "en": "Hints and autocomplete for SIMAI Framework classes, components and smart components in the editor."
+        "en": "Get suggestions and autocompletion for SIMAI Framework classes, components and smart components in your editor.",
+        "zh-Hans": "在编辑器中为 SIMAI Framework 的类、组件和智能组件提供提示和自动补全。",
+        "es": "Sugerencias y autocompletado de clases, componentes y componentes inteligentes de SIMAI Framework en el editor.",
+        "pt-BR": "Sugestões e preenchimento automático de classes, componentes e componentes inteligentes do SIMAI Framework no editor.",
+        "de": "Hinweise und Autovervollständigung für Klassen, Komponenten und Smart-Komponenten von SIMAI Framework direkt im Editor.",
+        "fr": "Suggestions et saisie semi-automatique pour les classes, les composants et les composants intelligents de SIMAI Framework dans l’éditeur.",
+        "it": "Suggerimenti e completamento automatico per classi, componenti e componenti smart di SIMAI Framework nell’editor.",
+        "ja": "エディターで SIMAI Framework のクラス、コンポーネント、スマートコンポーネントの入力候補と自動補完を利用できます。",
+        "ko": "편집기에서 SIMAI Framework의 클래스, 컴포넌트, 스마트 컴포넌트에 대한 도움말과 자동 완성을 제공합니다.",
+        "ar": "تلميحات وإكمال تلقائي لفئات SIMAI Framework ومكوّناته ومكوّناته الذكية داخل المحرّر."
       },
       "repository": "simai/ui-vscode",
       "placement": {
@@ -267,11 +519,29 @@
       "status": "stable",
       "title": {
         "ru": "Документация Docara",
-        "en": "Docara documentation"
+        "en": "Docara documentation",
+        "zh-Hans": "Docara 文档",
+        "es": "Documentación de Docara",
+        "pt-BR": "Documentação do Docara",
+        "de": "Docara-Dokumentation",
+        "fr": "Documentation de Docara",
+        "it": "Documentazione di Docara",
+        "ja": "Docara ドキュメント",
+        "ko": "Docara 문서",
+        "ar": "وثائق Docara"
       },
       "summary": {
         "ru": "Установка, структура сайта, навигация, локали, компоненты и публикация.",
-        "en": "Installation, site structure, navigation, locales, components and publishing."
+        "en": "Learn about installation, site structure, navigation, locales, components and publishing.",
+        "zh-Hans": "了解安装、站点结构、导航、语言区域设置、组件与发布。",
+        "es": "Instalación, estructura del sitio, navegación, configuración regional, componentes y publicación.",
+        "pt-BR": "Instalação, estrutura do site, navegação, configurações regionais, componentes e publicação.",
+        "de": "Installation, Websitestruktur, Navigation, Sprachversionen, Komponenten und Veröffentlichung.",
+        "fr": "Installation, structure du site, navigation, langues, composants et publication.",
+        "it": "Installazione, struttura del sito, navigazione, lingue, componenti e pubblicazione.",
+        "ja": "インストール、サイト構成、ナビゲーション、ロケール、コンポーネント、公開手順を解説します。",
+        "ko": "설치, 사이트 구조, 탐색 메뉴, 로캘, 컴포넌트, 사이트 게시 방법을 안내합니다.",
+        "ar": "التثبيت وبنية الموقع والتنقّل وإعداد اللغات والمكوّنات والنشر."
       },
       "repository": "simai/docara",
       "placement": {
@@ -286,11 +556,29 @@
       "status": "stable",
       "title": {
         "ru": "Исходный код",
-        "en": "Source code"
+        "en": "Source code",
+        "zh-Hans": "源代码",
+        "es": "Código fuente",
+        "pt-BR": "Código-fonte",
+        "de": "Quellcode",
+        "fr": "Code source",
+        "it": "Codice sorgente",
+        "ja": "ソースコード",
+        "ko": "소스 코드",
+        "ar": "الشفرة المصدرية"
       },
       "summary": {
         "ru": "Docara на GitHub: релизы, задачи и история изменений.",
-        "en": "Docara on GitHub: releases, issues and the change history."
+        "en": "Browse Docara releases, issues and change history on GitHub.",
+        "zh-Hans": "在 GitHub 上查看 Docara 的发布版本、议题和变更记录。",
+        "es": "Docara en GitHub: versiones, incidencias e historial de cambios.",
+        "pt-BR": "Docara no GitHub: lançamentos, issues e histórico de alterações.",
+        "de": "Docara auf GitHub mit Releases, Issues und Änderungshistorie.",
+        "fr": "Docara sur GitHub : versions, tickets et historique des modifications.",
+        "it": "Docara su GitHub: versioni, segnalazioni e cronologia delle modifiche.",
+        "ja": "Docara のリリース、課題、変更履歴を GitHub で確認できます。",
+        "ko": "GitHub에서 Docara의 릴리스, 이슈, 변경 이력을 확인할 수 있습니다.",
+        "ar": "Docara على GitHub، بما في ذلك الإصدارات والمسائل المطروحة وسجلّ التغييرات."
       },
       "repository": "simai/docara",
       "placement": {
@@ -306,11 +594,29 @@
       "version": "1.0",
       "title": {
         "ru": "AI First",
-        "en": "AI First"
+        "en": "AI First",
+        "zh-Hans": "AI First",
+        "es": "AI First",
+        "pt-BR": "AI First",
+        "de": "AI First",
+        "fr": "AI First",
+        "it": "AI First",
+        "ja": "AI First",
+        "ko": "AI First",
+        "ar": "AI First"
       },
       "summary": {
         "ru": "Как проект описывает свои знания и возможности, чтобы их находили и читали ИИ-агенты и инструменты.",
-        "en": "How a project describes its knowledge and capabilities so that AI agents and tools can find and read them."
+        "en": "How to describe a project’s knowledge and capabilities so AI agents and tools can find and read them.",
+        "zh-Hans": "了解项目如何描述自身的知识与能力，让 AI 智能体和工具能够发现并读取这些信息。",
+        "es": "Cómo describir los conocimientos y capacidades de un proyecto para que los agentes y las herramientas de IA puedan encontrarlos y leerlos.",
+        "pt-BR": "Como descrever o conhecimento e os recursos de um projeto para que agentes e ferramentas de IA possam encontrá-los e lê-los.",
+        "de": "Wie Projekte ihr Wissen und ihre Fähigkeiten so beschreiben, dass KI-Agenten und Werkzeuge sie finden und lesen können.",
+        "fr": "Comment décrire les connaissances et les capacités d’un projet pour que les agents et les outils d’IA puissent les trouver et les lire.",
+        "it": "Come descrivere le conoscenze e le capacità di un progetto perché gli agenti e gli strumenti di IA possano trovarle e leggerle.",
+        "ja": "AI エージェントやツールがプロジェクトの知識や機能を見つけて読み取れるように記述する方法を定めます。",
+        "ko": "AI 에이전트와 도구가 프로젝트의 지식과 기능을 찾아 읽을 수 있도록 기술하는 방법을 정의합니다.",
+        "ar": "كيف يصف المشروع معارفه وإمكاناته بحيث يستطيع وكلاء الذكاء الاصطناعي وأدواته العثور عليها وقراءتها."
       },
       "repository": "zabarov/ai-first",
       "placement": {
@@ -326,11 +632,29 @@
       "version": "1.0.0",
       "title": {
         "ru": "Standard Contract",
-        "en": "Standard Contract"
+        "en": "Standard Contract",
+        "zh-Hans": "Standard Contract",
+        "es": "Standard Contract",
+        "pt-BR": "Standard Contract",
+        "de": "Standard Contract",
+        "fr": "Standard Contract",
+        "it": "Standard Contract",
+        "ja": "Standard Contract",
+        "ko": "Standard Contract",
+        "ar": "Standard Contract"
       },
       "summary": {
         "ru": "Правила, которые объекты выбирают, наследуют и применяют: закреплённые зависимости и отдельный профиль жизненного цикла.",
-        "en": "The rules objects select, inherit and use, with pinned dependencies and a separate lifecycle profile."
+        "en": "Rules that objects select, inherit and apply, with pinned dependencies and a separate lifecycle profile.",
+        "zh-Hans": "规定对象如何选择、继承和应用规则，并锁定依赖项、单独定义生命周期配置。",
+        "es": "Reglas que los objetos seleccionan, heredan y aplican, con dependencias fijadas y un perfil de ciclo de vida independiente.",
+        "pt-BR": "Regras que os objetos selecionam, herdam e aplicam, com dependências fixadas e um perfil de ciclo de vida separado.",
+        "de": "Regeln, die Objekte auswählen, erben und anwenden, mit festgeschriebenen Abhängigkeiten und einem eigenen Lebenszyklusprofil.",
+        "fr": "Les objets peuvent choisir des règles, en hériter et les appliquer. Le standard prévoit des dépendances figées et un profil de cycle de vie distinct.",
+        "it": "Le regole che gli oggetti scelgono, ereditano e applicano, con dipendenze a versioni fisse e un profilo del ciclo di vita separato.",
+        "ja": "オブジェクトが選択、継承、適用するルールを定めます。依存関係を固定し、ライフサイクルを個別のプロファイルで管理します。",
+        "ko": "객체가 선택하고 상속하고 적용하는 규칙을 정의합니다. 의존성을 고정하고 수명 주기는 별도의 프로필로 관리합니다.",
+        "ar": "قواعد تختارها الكائنات وترثها وتطبّقها، مع تبعيات مثبّتة الإصدار وملف تعريف مستقل لدورة الحياة."
       },
       "repository": "zabarov/ai-first",
       "placement": {
@@ -346,11 +670,29 @@
       "version": "1.6.0",
       "title": {
         "ru": "Mirai Graph",
-        "en": "Mirai Graph"
+        "en": "Mirai Graph",
+        "zh-Hans": "Mirai Graph",
+        "es": "Mirai Graph",
+        "pt-BR": "Mirai Graph",
+        "de": "Mirai Graph",
+        "fr": "Mirai Graph",
+        "it": "Mirai Graph",
+        "ja": "Mirai Graph",
+        "ko": "Mirai Graph",
+        "ar": "Mirai Graph"
       },
       "summary": {
         "ru": "Знания проекта в виде графа: требования, зависимости, риски, решения и доказательства, которые проверяют и разработчики, и ИИ-ассистенты.",
-        "en": "Project knowledge as a graph: requirements, dependencies, risks, decisions and evidence that developers and AI assistants can validate."
+        "en": "Represent project knowledge as a graph of requirements, dependencies, risks, decisions and evidence that developers and AI assistants can verify.",
+        "zh-Hans": "以图的形式组织项目知识，让开发者和 AI 助手都能核验需求、依赖关系、风险、决策及其依据。",
+        "es": "El conocimiento del proyecto en forma de grafo: requisitos, dependencias, riesgos, decisiones y evidencias que pueden verificar tanto los desarrolladores como los asistentes de IA.",
+        "pt-BR": "O conhecimento do projeto em forma de grafo: requisitos, dependências, riscos, decisões e evidências que desenvolvedores e assistentes de IA podem verificar.",
+        "de": "Projektwissen als Graph aus Anforderungen, Abhängigkeiten, Risiken, Entscheidungen und Nachweisen, die Entwickler und KI-Assistenten prüfen können.",
+        "fr": "Les connaissances du projet sous forme de graphe : exigences, dépendances, risques, décisions et éléments de preuve vérifiables par les développeurs et les assistants d’IA.",
+        "it": "Le conoscenze del progetto in un grafo: requisiti, dipendenze, rischi, decisioni e prove verificabili da sviluppatori e assistenti di IA.",
+        "ja": "プロジェクトの知識をグラフで表現します。要件、依存関係、リスク、意思決定とその根拠を、開発者も AI アシスタントも検証できます。",
+        "ko": "프로젝트 지식을 그래프로 표현합니다. 개발자와 AI 어시스턴트가 요구 사항, 의존성, 위험, 결정 사항과 근거를 검증할 수 있습니다.",
+        "ar": "معارف المشروع في رسم بياني يربط المتطلبات والتبعيات والمخاطر والقرارات والأدلة، ويتيح للمطورين ومساعدي الذكاء الاصطناعي التحقق منها."
       },
       "repository": "zabarov/mirai-graph",
       "placement": {
@@ -366,11 +708,29 @@
       "version": "1.2.0",
       "title": {
         "ru": "SitePack",
-        "en": "SitePack"
+        "en": "SitePack",
+        "zh-Hans": "SitePack",
+        "es": "SitePack",
+        "pt-BR": "SitePack",
+        "de": "SitePack",
+        "fr": "SitePack",
+        "it": "SitePack",
+        "ja": "SitePack",
+        "ko": "SitePack",
+        "ar": "SitePack"
       },
       "summary": {
         "ru": "Открытый формат пакетов структурированных данных и цифровых ресурсов для переноса между системами: спецификация, схемы и валидаторы.",
-        "en": "An open format for packages of structured data and digital assets moving between systems: specification, schemas and validators."
+        "en": "An open format for transferring structured data and digital assets between systems, with a specification, schemas and validators.",
+        "zh-Hans": "用于跨系统传输结构化数据和数字资源的开放打包格式，提供规范、模式和验证工具。",
+        "es": "Formato abierto para transferir paquetes de datos estructurados y recursos digitales entre sistemas. Incluye la especificación, los esquemas y los validadores.",
+        "pt-BR": "Formato aberto para transferir pacotes de dados estruturados e recursos digitais entre sistemas. Inclui especificação, esquemas e validadores.",
+        "de": "Offenes Paketformat für den Austausch strukturierter Daten und digitaler Ressourcen zwischen Systemen, mit Spezifikation, Schemas und Prüfwerkzeugen.",
+        "fr": "Un format ouvert pour transférer des paquets de données structurées et de ressources numériques entre systèmes, avec sa spécification, ses schémas et ses validateurs.",
+        "it": "Un formato aperto per trasferire pacchetti di dati strutturati e risorse digitali tra sistemi, con specifica, schemi e validatori.",
+        "ja": "構造化データとデジタル資産をシステム間で受け渡すためのオープンなパッケージ形式。仕様、スキーマ、検証ツールを提供します。",
+        "ko": "구조화된 데이터와 디지털 자산을 시스템 간에 옮기기 위한 개방형 패키지 형식입니다. 명세, 스키마, 검증 도구를 제공합니다.",
+        "ar": "تنسيق مفتوح لحزم البيانات المنظّمة والموارد الرقمية ونقلها بين الأنظمة، مع المواصفات والمخططات وأدوات التحقق."
       },
       "repository": "simai/sitepack",
       "placement": {
@@ -385,11 +745,29 @@
       "status": "stable",
       "title": {
         "ru": "Стандарты SIMAI Framework",
-        "en": "SIMAI Framework standards"
+        "en": "SIMAI Framework standards",
+        "zh-Hans": "SIMAI Framework 标准",
+        "es": "Estándares de SIMAI Framework",
+        "pt-BR": "Padrões do SIMAI Framework",
+        "de": "Standards für SIMAI Framework",
+        "fr": "Standards de SIMAI Framework",
+        "it": "Standard di SIMAI Framework",
+        "ja": "SIMAI Framework の標準",
+        "ko": "SIMAI Framework 표준",
+        "ar": "معايير SIMAI Framework"
       },
       "summary": {
         "ru": "Девять стандартов фреймворка: составные компоненты, пакеты компонентов, фрагменты интерфейса, правила взаимодействия, фоновые эффекты, разработка с ИИ и другие.",
-        "en": "Nine framework standards: composite components, component packages, interface fragments, interaction rules, background effects, AI development and more."
+        "en": "Nine framework standards cover composite components, component packages, interface fragments, interaction rules, background effects, AI-assisted development and more.",
+        "zh-Hans": "九项框架标准涵盖复合组件、组件包、界面片段、交互规则、背景效果和 AI 辅助开发等主题。",
+        "es": "Nueve estándares del framework que abarcan componentes compuestos, paquetes de componentes, fragmentos de interfaz, reglas de interacción, efectos de fondo, desarrollo con IA y otros temas.",
+        "pt-BR": "Nove padrões do framework que abrangem componentes compostos, pacotes de componentes, fragmentos de interface, regras de interação, efeitos de fundo, desenvolvimento com IA e outros temas.",
+        "de": "Neun Framework-Standards, unter anderem für zusammengesetzte Komponenten, Komponentenpakete, Oberflächenfragmente, Interaktionsregeln, Hintergrundeffekte und KI-gestützte Entwicklung.",
+        "fr": "Neuf standards du framework couvrant notamment les composants composites, les paquets de composants, les fragments d’interface, les règles d’interaction, les effets d’arrière-plan et le développement avec l’IA.",
+        "it": "Nove standard del framework dedicati a componenti compositi, pacchetti di componenti, frammenti di interfaccia, regole di interazione, effetti di sfondo, sviluppo con l’IA e altro ancora.",
+        "ja": "複合コンポーネント、コンポーネントパッケージ、UI の断片、インタラクションルール、背景エフェクト、AI を活用した開発などを扱う 9 つの標準です。",
+        "ko": "복합 컴포넌트, 컴포넌트 패키지, UI 조각, 상호작용 규칙, 배경 효과, AI를 활용한 개발 등을 다루는 아홉 가지 표준입니다.",
+        "ar": "تسعة معايير لإطار العمل تشمل المكوّنات المركّبة وحزم المكوّنات وأجزاء الواجهات وقواعد التفاعل وتأثيرات الخلفية والتطوير بمساعدة الذكاء الاصطناعي وغيرها."
       },
       "repository": "simai/ui-source",
       "placement": {
@@ -405,11 +783,29 @@
       "version": "1.17.2",
       "title": {
         "ru": "simai-env",
-        "en": "simai-env"
+        "en": "simai-env",
+        "zh-Hans": "simai-env",
+        "es": "simai-env",
+        "pt-BR": "simai-env",
+        "de": "simai-env",
+        "fr": "simai-env",
+        "it": "simai-env",
+        "ja": "simai-env",
+        "ko": "simai-env",
+        "ar": "simai-env"
       },
       "summary": {
         "ru": "Настройка сервера Ubuntu для PHP-проектов в два шага: nginx, PHP, MySQL, Node, сертификаты и меню управления сайтами.",
-        "en": "Two-step Ubuntu server setup for PHP projects: nginx, PHP, MySQL, Node, certificates and a menu to manage sites."
+        "en": "Set up an Ubuntu server for PHP projects in two steps, with nginx, PHP, MySQL, Node, certificates and a menu for managing sites.",
+        "zh-Hans": "只需两步即可为 PHP 项目配置 Ubuntu 服务器，包括 nginx、PHP、MySQL、Node、证书和网站管理菜单。",
+        "es": "Configura un servidor Ubuntu para proyectos PHP en dos pasos, con nginx, PHP, MySQL, Node, certificados y un menú de gestión de sitios web.",
+        "pt-BR": "Configure um servidor Ubuntu para projetos PHP em duas etapas, com nginx, PHP, MySQL, Node, certificados e um menu de gerenciamento de sites.",
+        "de": "Ubuntu-Server für PHP-Projekte in zwei Schritten einrichten, mit nginx, PHP, MySQL, Node, Zertifikaten und einem Menü zur Websiteverwaltung.",
+        "fr": "Configurez un serveur Ubuntu pour vos projets PHP en deux étapes : nginx, PHP, MySQL, Node, certificats et menu de gestion des sites.",
+        "it": "Configura in due passaggi un server Ubuntu per progetti PHP: nginx, PHP, MySQL, Node, certificati e un menu per gestire i siti.",
+        "ja": "PHP プロジェクト用の Ubuntu サーバーを 2 ステップで構築。nginx、PHP、MySQL、Node、証明書、サイト管理メニューを設定します。",
+        "ko": "PHP 프로젝트용 Ubuntu 서버를 두 단계로 구성합니다. nginx, PHP, MySQL, Node, 인증서와 사이트 관리 메뉴를 설정합니다.",
+        "ar": "إعداد خادم Ubuntu لمشاريع PHP في خطوتين، مع nginx وPHP وMySQL وNode وشهادات الأمان وقائمة لإدارة المواقع."
       },
       "repository": "simai/simai-env",
       "placement": {
