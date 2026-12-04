@@ -107,7 +107,7 @@ export async function assemble(out, data, lock = portalLock()) {
     const product = products.get(artifact.product);
     if (!product) throw new Error(`${where}: not a registry product`);
     if (product.placement.mode !== 'assembled') throw new Error(`${where}: the registry placement is ${product.placement.mode}, not assembled`);
-    const live = data.locales.filter((locale) => locale.status === 'live').map((locale) => locale.id);
+    const live = data.locales.filter((locale) => locale.status === 'live').map((locale) => locale.slug);
     const expected = live.map((locale) => `/${product.placement.path.replace('{locale}', locale)}`);
     if (!expected.includes(artifact.base_path)) throw new Error(`${where}: base_path ${artifact.base_path} is not the registry path (${expected.join(', ')})`);
     for (const other of paths) {

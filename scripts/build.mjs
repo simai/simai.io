@@ -12,7 +12,7 @@
 import {execFileSync} from 'node:child_process';
 import {copyFileSync, cpSync, mkdirSync, readFileSync, rmSync, writeFileSync} from 'node:fs';
 import {join, resolve} from 'node:path';
-import {ROOT, checkRegistry, effectsBase, frameworkBase, liveLocales, lock, pages, registry, strings} from './lib/registry.mjs';
+import {ROOT, checkRegistry, dirOf, effectsBase, frameworkBase, liveLocales, lock, pages, registry, slugOf, strings} from './lib/registry.mjs';
 import {assemble, portalLock} from './lib/assemble.mjs';
 
 const PRODUCTION = 'https://simai.io/';
@@ -64,7 +64,7 @@ const logo = readFileSync(join(ROOT, 'site', 'partials', 'logo.svg'), 'utf8');
 // locale without one is sent to the default locale's artifact.
 const assembledLocales = new Map();
 for (const artifact of portalLock().artifacts) {
-  const locale = artifact.base_path.split('/')[1];
+  const locale = data.locales.find((item) => item.slug === artifact.base_path.split('/')[1])?.id;
   if (!assembledLocales.has(artifact.product)) assembledLocales.set(artifact.product, new Set());
   assembledLocales.get(artifact.product).add(locale);
 }
@@ -78,7 +78,7 @@ function productHref(product, locale, root) {
     const locales = assembledLocales.get(product.id) ?? new Set();
     const target = locales.has(locale) ? locale : data.default_locale;
     if (!locales.has(target)) throw new Error(`build: ${product.id} is assembled but has no artifact for ${target}`);
-    return {href: root + placement.path.replace('{locale}', target), language: target === locale ? null : target};
+    return {href: root + placement.path.replace('{locale}', slugOf(data, target)), language: target === locale ? null : target};
   }
   return {href: null};
 }
@@ -123,7 +123,7 @@ function langs(locale, root, dictionary) {
   const locales = data.locales.filter((item) => item.status === 'live');
   if (locales.length < 2) return '';
   const check = '<sf-icon icon="check" aria-hidden="true"></sf-icon>';
-  const options = locales.map((item) => `            <li><a class="lang__option" href="${escape(`${root}${item.id}/`)}" lang="${item.id}" hreflang="${item.id}"${item.id === locale ? ' aria-current="page"' : ''}><span>${escape(item.label)}</span>${item.id === locale ? check : ''}</a></li>`);
+  const options = locales.map((item) => `            <li><a class="lang__option" href="${escape(`${root}${item.slug}/`)}" lang="${item.id}" hreflang="${item.id}"${item.id === locale ? ' aria-current="page"' : ''}><span>${escape(item.label)}</span>${item.id === locale ? check : ''}</a></li>`);
   return [
     '      <details class="lang" data-lang-menu>',
     `        <summary class="lang__trigger sf-icon-button sf-icon-button--icon sf-icon-button--on-surface sf-icon-button--link sf-icon-button--size-1/2 radius-default cursor-pointer" aria-label="${escape(dictionary['lang.label'])}" aria-expanded="false"><sf-icon icon="language" aria-hidden="true"></sf-icon></summary>`,
@@ -136,10 +136,11 @@ function langs(locale, root, dictionary) {
   ].join('\n');
 }
 
-const alternates = (path) => [...live.map((locale) => `<link rel="alternate" hreflang="${locale}" href="${escape(`${siteUrl}${locale}/${path}`)}">`), `<link rel="alternate" hreflang="x-default" href="${escape(`${siteUrl}${data.default_locale}/${path}`)}">`].join('\n');
+const alternates = (path) => [...live.map((locale) => `<link rel="alternate" hreflang="${locale}" href="${escape(`${siteUrl}${slugOf(data, locale)}/${path}`)}">`), `<link rel="alternate" hreflang="x-default" href="${escape(`${siteUrl}${slugOf(data, data.default_locale)}/${path}`)}">`].join('\n');
 
 const common = (locale, root, home, page, dictionary, canonicalPath) => ({
   LANG: locale,
+  DIR: dirOf(data, locale),
   ROOT: root,
   HOME: home,
   LOGO: logo.trim(),
@@ -175,8 +176,9 @@ for (const locale of live) {
     cards(family, locale, '../', dictionary),
     '  </section>',
   ].join('\n')).join('\n');
-  write(locale, render(template('home'), {
-    ...common(locale, '../', './', '', dictionary, `${locale}/`),
+  const slug = slugOf(data, locale);
+  write(slug, render(template('home'), {
+    ...common(locale, '../', './', '', dictionary, `${slug}/`),
     TITLE: escape(content.home.title),
     DESCRIPTION: escape(content.home.description),
     HEADING: escape(content.home.heading),
@@ -184,35 +186,38 @@ for (const locale of live) {
     EFFECT: escape(content.home.effect),
     FAMILIES: families,
   }, dictionary));
-  sitemap.push(`${locale}/`);
+  sitemap.push(`${slug}/`);
 
   // The family pages of the first portal build moved to sections of the
   // home page; their addresses stay and send the reader there.
   for (const family of data.families) {
-    write(join(locale, family.path), render(template('redirect'), {
+    write(join(slug, family.path), render(template('redirect'), {
       LANG: locale,
+      DIR: dirOf(data, locale),
       TITLE: escape(`${family.title[locale]} — SIMAI`),
       TARGET: `../#${family.id}`,
-      CANONICAL: escape(`${siteUrl}${locale}/`),
+      CANONICAL: escape(`${siteUrl}${slug}/`),
     }, dictionary));
   }
 }
 
 // The entry page: the Yandex verification tag lives here, at the apex.
 const entryLocale = data.default_locale;
+const entrySlug = slugOf(data, entryLocale);
 const entryStrings = strings(entryLocale);
 writeFileSync(join(out, 'index.html'), render(template('entry'), {
   LANG: entryLocale,
+  DIR: dirOf(data, entryLocale),
   YANDEX_VERIFICATION,
   ROBOTS: robots,
-  TARGET: `${entryLocale}/`,
-  CANONICAL: escape(`${siteUrl}${entryLocale}/`),
+  TARGET: `${entrySlug}/`,
+  CANONICAL: escape(`${siteUrl}${entrySlug}/`),
   ALTERNATES: alternates(''),
 }, entryStrings));
 
 // 404.html is served at any depth, so its links take the base path.
 writeFileSync(join(out, '404.html'), render(template('notfound'), {
-  ...common(entryLocale, basePath, `${basePath}${entryLocale}/`, `${basePath}${entryLocale}/`, entryStrings, `${entryLocale}/`),
+  ...common(entryLocale, basePath, `${basePath}${entrySlug}/`, `${basePath}${entrySlug}/`, entryStrings, `${entrySlug}/`),
   TITLE: escape(`${entryStrings['notfound.title']} — SIMAI`),
   DESCRIPTION: escape(entryStrings['notfound.lead']),
 }, entryStrings));
@@ -241,5 +246,5 @@ writeFileSync(join(out, '.nojekyll'), '');
 // For the simai-env server (docs/SERVER.md): / is a server-side 302 there,
 // so the release is checked on the default locale's home.
 mkdirSync(join(out, '.simai'), {recursive: true});
-writeFileSync(join(out, '.simai', 'app.json'), `${JSON.stringify({schema: 'simai-app/1', profile: 'static', health: {path: `/${data.default_locale}/`}}, null, 2)}\n`);
+writeFileSync(join(out, '.simai', 'app.json'), `${JSON.stringify({schema: 'simai-app/1', profile: 'static', health: {path: `/${entrySlug}/`}}, null, 2)}\n`);
 console.log(`build: ${sitemap.length} pages for ${siteUrl}${indexed ? '' : ' (noindex)'}, build ${commit.slice(0, 12)}, Framework ${framework.pair} -> ${out}`);

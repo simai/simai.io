@@ -16,8 +16,9 @@ for a while.
   `SIMAI_DEPLOY_KNOWN_HOSTS`.
 - The workflow stays off until the repository variable
   `SIMAI_SERVER_DEPLOY` is `true`.
-- The build ships `.simai/app.json` with health path `/ru/`. On the server,
-  `/` is a 302 to `/ru/` done by nginx, so the entry page is only there for
+- The build ships `.simai/app.json` with health path `/en/` (the default
+  locale since 2026-12, SIMAI localization standard 1.0). On the server,
+  `/` is a 302 to `/en/` done by nginx (`site redirect-add`), so the entry page is only there for
   Pages.
 - Rollback: `simai-admin.sh site deploy-rollback --domain simai.io` on the
   server, or put DNS back on Pages.

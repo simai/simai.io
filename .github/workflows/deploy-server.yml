@@ -55,5 +55,5 @@ jobs:
       - name: Check the deployed release on the server
         run: |
           set -euo pipefail
-          curl -fsS --resolve simai.io:443:201.51.24.222 https://simai.io/ru/ -o /dev/null || \
-            curl -fsS --resolve simai.io:80:201.51.24.222 http://simai.io/ru/ -o /dev/null
+          curl -fsS --resolve simai.io:443:201.51.24.222 https://simai.io/en/ -o /dev/null || \
+            curl -fsS --resolve simai.io:80:201.51.24.222 http://simai.io/en/ -o /dev/null

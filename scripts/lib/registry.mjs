@@ -14,6 +14,10 @@ export const lock = () => readJson(join(ROOT, 'framework.lock.json'));
 export const frameworkBase = (framework = lock()) => framework.cdn.replace('{version}', framework.ui.version).replace('{commit}', framework.ui.commit);
 export const effectsBase = (framework = lock()) => framework.effects.cdn.replace('{commit}', framework.effects.commit);
 export const liveLocales = (data) => data.locales.filter((locale) => locale.status === 'live').map((locale) => locale.id);
+// A locale's URL prefix and writing direction (SIMAI localization standard 1.0:
+// the id is BCP 47, the address carries its lower-case slug).
+export const slugOf = (data, id) => data.locales.find((locale) => locale.id === id).slug;
+export const dirOf = (data, id) => data.locales.find((locale) => locale.id === id).direction;
 export const strings = (locale) => readJson(join(ROOT, 'content', locale, 'strings.json'));
 export const pages = (locale) => readJson(join(ROOT, 'content', locale, 'pages.json'));
 

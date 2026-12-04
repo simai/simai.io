@@ -34,16 +34,30 @@
         "additionalProperties": false,
         "required": [
           "id",
+          "slug",
           "label",
+          "direction",
           "status"
         ],
         "properties": {
           "id": {
             "$ref": "#/$defs/locale"
           },
+          "slug": {
+            "type": "string",
+            "pattern": "^[a-z]{2}(-[a-z0-9]+)?$",
+            "description": "URL prefix: the id in lower case (zh-hans, pt-br)."
+          },
           "label": {
             "type": "string",
-            "minLength": 1
+            "minLength": 1,
+            "description": "The language name in that language."
+          },
+          "direction": {
+            "enum": [
+              "ltr",
+              "rtl"
+            ]
           },
           "status": {
             "enum": [
@@ -161,7 +175,8 @@
     },
     "locale": {
       "type": "string",
-      "pattern": "^[a-z]{2}$"
+      "pattern": "^[a-z]{2}(-([A-Z][a-z]{3}|[A-Z]{2}))?$",
+      "description": "BCP 47 locale id (SIMAI localization standard 1.0): en, ru, zh-Hans, pt-BR."
     },
     "status": {
       "enum": [
@@ -175,7 +190,7 @@
       "description": "Text per locale; every live locale is required (checked by scripts/check.mjs).",
       "minProperties": 1,
       "propertyNames": {
-        "pattern": "^[a-z]{2}$"
+        "pattern": "^[a-z]{2}(-([A-Z][a-z]{3}|[A-Z]{2}))?$"
       },
       "additionalProperties": {
         "type": "string",
